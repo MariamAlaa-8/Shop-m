@@ -6,6 +6,9 @@ const nextConfig = {
   typescript: {
     ignoreBuildErrors: true,
   },
+  images: {
+    domains: ["ecommerce.routemisr.com"],
+  },
 }
 
 export default nextConfig
